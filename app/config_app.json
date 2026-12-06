@@ -1,0 +1,353 @@
+{
+  "modelo": "XGBoost otimizado (30 atributos)",
+  "atributos": [
+    {
+      "nome": "ALTURA",
+      "binario": false,
+      "min": 125.0,
+      "max": 207.0,
+      "mediana": 165.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "FREQ_CARDICA",
+      "binario": false,
+      "min": 20.0,
+      "max": 225.0,
+      "mediana": 85.43015159005378,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLICEMIA",
+      "binario": false,
+      "min": 10.0,
+      "max": 593.4984610236013,
+      "mediana": 139.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "SEXO",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 1.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "DIABETES MELLITUS INSULINO-DEPENDENTE - COM COMPLICACOES CIRCULATORIAS PERIFERICAS",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Insulina NPH humana 100 Ul/ml frasco10ml",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Acido Acetilsalicílico 100 mg comprimido",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Hidrocortisona injetável 100 mg frasco-ampola ",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Insulina Regular 100 UI/ ml + NaCl 0,9%",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Fentanila 500 mg/ 10 ml, 2 Amp + NaCl 0,9%",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Heparina para manutenção de PiA 500 UI (0,1 ml) + NaCl 0,9%",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Cateter venoso central jugular esquerda",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "Ventilação Mecânica Invasiva ",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_MEDIA_24H",
+      "binario": false,
+      "min": 11.0,
+      "max": 500.0,
+      "mediana": 145.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_DP_24H",
+      "binario": false,
+      "min": 0.0,
+      "max": 323.14779900225216,
+      "mediana": 24.15619326826873,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_MIN_24H",
+      "binario": false,
+      "min": 10.0,
+      "max": 500.0,
+      "mediana": 114.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_MAX_24H",
+      "binario": false,
+      "min": 11.0,
+      "max": 500.0,
+      "mediana": 173.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_N_24H",
+      "binario": false,
+      "min": 0.0,
+      "max": 143.0,
+      "mediana": 4.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_HIPO_24H",
+      "binario": false,
+      "min": 0.0,
+      "max": 15.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_HIPER_24H",
+      "binario": false,
+      "min": 0.0,
+      "max": 64.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "FREQ_CARDICA_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "FREQ_RESPIRATORIA_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 1.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "PRESSAO_ARTERIAL_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 1.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "TEMPERATURA_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 1.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "SATURACAO_O2_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLICEMIA_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_MEDIA_24H_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_DP_24H_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_MIN_24H_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    },
+    {
+      "nome": "GLIC_MAX_24H_is_na",
+      "binario": true,
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "passo": 1.0
+    }
+  ],
+  "pacientes": {
+    "Paciente A: diabético, glicemia elevada e instável": {
+      "ALTURA": 170.0,
+      "FREQ_CARDICA": 104.0,
+      "GLICEMIA": 248.0,
+      "SEXO": 1.0,
+      "DIABETES MELLITUS INSULINO-DEPENDENTE - COM COMPLICACOES CIRCULATORIAS PERIFERICAS": 1.0,
+      "Insulina NPH humana 100 Ul/ml frasco10ml": 1.0,
+      "Acido Acetilsalicílico 100 mg comprimido": 0,
+      "Hidrocortisona injetável 100 mg frasco-ampola ": 1.0,
+      "Insulina Regular 100 UI/ ml + NaCl 0,9%": 1.0,
+      "Fentanila 500 mg/ 10 ml, 2 Amp + NaCl 0,9%": 1.0,
+      "Heparina para manutenção de PiA 500 UI (0,1 ml) + NaCl 0,9%": 0,
+      "Cateter venoso central jugular esquerda": 1.0,
+      "Ventilação Mecânica Invasiva ": 1.0,
+      "GLIC_MEDIA_24H": 226.0,
+      "GLIC_DP_24H": 48.0,
+      "GLIC_MIN_24H": 158.0,
+      "GLIC_MAX_24H": 295.0,
+      "GLIC_N_24H": 6.0,
+      "GLIC_HIPO_24H": 0.0,
+      "GLIC_HIPER_24H": 4.0,
+      "FREQ_CARDICA_is_na": 0,
+      "FREQ_RESPIRATORIA_is_na": 0,
+      "PRESSAO_ARTERIAL_is_na": 0,
+      "TEMPERATURA_is_na": 0,
+      "SATURACAO_O2_is_na": 0,
+      "GLICEMIA_is_na": 0.0,
+      "GLIC_MEDIA_24H_is_na": 0,
+      "GLIC_DP_24H_is_na": 0,
+      "GLIC_MIN_24H_is_na": 0,
+      "GLIC_MAX_24H_is_na": 0
+    },
+    "Paciente B: não diabético, glicemia estável na faixa": {
+      "ALTURA": 160.0,
+      "FREQ_CARDICA": 78.0,
+      "GLICEMIA": 116.0,
+      "SEXO": 0.0,
+      "DIABETES MELLITUS INSULINO-DEPENDENTE - COM COMPLICACOES CIRCULATORIAS PERIFERICAS": 0,
+      "Insulina NPH humana 100 Ul/ml frasco10ml": 0,
+      "Acido Acetilsalicílico 100 mg comprimido": 1.0,
+      "Hidrocortisona injetável 100 mg frasco-ampola ": 0,
+      "Insulina Regular 100 UI/ ml + NaCl 0,9%": 0,
+      "Fentanila 500 mg/ 10 ml, 2 Amp + NaCl 0,9%": 0,
+      "Heparina para manutenção de PiA 500 UI (0,1 ml) + NaCl 0,9%": 0,
+      "Cateter venoso central jugular esquerda": 0,
+      "Ventilação Mecânica Invasiva ": 0,
+      "GLIC_MEDIA_24H": 121.0,
+      "GLIC_DP_24H": 10.0,
+      "GLIC_MIN_24H": 106.0,
+      "GLIC_MAX_24H": 134.0,
+      "GLIC_N_24H": 4.0,
+      "GLIC_HIPO_24H": 0.0,
+      "GLIC_HIPER_24H": 0.0,
+      "FREQ_CARDICA_is_na": 0,
+      "FREQ_RESPIRATORIA_is_na": 0,
+      "PRESSAO_ARTERIAL_is_na": 0,
+      "TEMPERATURA_is_na": 0,
+      "SATURACAO_O2_is_na": 0,
+      "GLICEMIA_is_na": 0.0,
+      "GLIC_MEDIA_24H_is_na": 0,
+      "GLIC_DP_24H_is_na": 0,
+      "GLIC_MIN_24H_is_na": 0,
+      "GLIC_MAX_24H_is_na": 0
+    },
+    "Paciente C: diabético, sem glicemia recente": {
+      "ALTURA": 172.0,
+      "FREQ_CARDICA": 96.0,
+      "GLICEMIA": 139.0,
+      "SEXO": 1.0,
+      "DIABETES MELLITUS INSULINO-DEPENDENTE - COM COMPLICACOES CIRCULATORIAS PERIFERICAS": 1.0,
+      "Insulina NPH humana 100 Ul/ml frasco10ml": 1.0,
+      "Acido Acetilsalicílico 100 mg comprimido": 0,
+      "Hidrocortisona injetável 100 mg frasco-ampola ": 1.0,
+      "Insulina Regular 100 UI/ ml + NaCl 0,9%": 0,
+      "Fentanila 500 mg/ 10 ml, 2 Amp + NaCl 0,9%": 0,
+      "Heparina para manutenção de PiA 500 UI (0,1 ml) + NaCl 0,9%": 0,
+      "Cateter venoso central jugular esquerda": 0,
+      "Ventilação Mecânica Invasiva ": 1.0,
+      "GLIC_MEDIA_24H": 145.0,
+      "GLIC_DP_24H": 24.15619326826873,
+      "GLIC_MIN_24H": 114.0,
+      "GLIC_MAX_24H": 173.0,
+      "GLIC_N_24H": 0.0,
+      "GLIC_HIPO_24H": 0.0,
+      "GLIC_HIPER_24H": 0.0,
+      "FREQ_CARDICA_is_na": 0,
+      "FREQ_RESPIRATORIA_is_na": 0,
+      "PRESSAO_ARTERIAL_is_na": 0,
+      "TEMPERATURA_is_na": 0,
+      "SATURACAO_O2_is_na": 0,
+      "GLICEMIA_is_na": 1.0,
+      "GLIC_MEDIA_24H_is_na": 1.0,
+      "GLIC_DP_24H_is_na": 1.0,
+      "GLIC_MIN_24H_is_na": 1.0,
+      "GLIC_MAX_24H_is_na": 1.0
+    }
+  },
+  "metricas_teste": {
+    "Acuracia": 0.7870797514682101,
+    "Precisao": 0.8159044693462554,
+    "Recall": 0.6955848179705655,
+    "Especificidade": 0.865492824176519,
+    "F1": 0.7509557183816502,
+    "ROC_AUC": 0.855149949073456,
+    "PR_AUC": 0.854040897905787
+  },
+  "n_internacoes_teste": 741
+}
